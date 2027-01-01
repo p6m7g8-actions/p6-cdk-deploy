@@ -1,6 +1,6 @@
-# p6m7g8-actions/cdk-deploy
+# p6m7g8-actions/p6-cdk-deploy
 
-- [p6m7g8-actions/cdk-deploy](#p6m7g8-actionscdk-deploy)
+- [p6m7g8-actions/p6-cdk-deploy](#p6m7g8-actionsp6-cdk-deploy)
   - [Usage](#usage)
 
 ## Usage
